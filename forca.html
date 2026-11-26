@@ -13,8 +13,9 @@
     <p>Tentativas: <span id="tentativas">10</span></p>
     <p>Letras Inválidas: <span id="descartados"></span></p>
 
-    <input type="text" id="campo-letra" maxlength="1" placeholder="Digite uma letra:">
+  <input type="text" id="campo-letra" maxlength="1" placeholder="Digite uma letra:">
     <button id="btn-enter">Enter</button>
+    <button id="btn-reiniciar">Reiniciar Jogo</button>
 
 
     <svg id="boneco" width="200" height="250" viewBox="0 0 200 250">
@@ -32,13 +33,13 @@
     <line class="perna-dir" x1="130" y1="150" x2="152" y2="190" stroke="black" stroke-width="3"/>      <!-- 6 perna direita -->
     <line class="pe-esq" x1="108" y1="190" x2="98" y2="190" stroke="black" stroke-width="3"/>       <!-- 7 pé esquerdo -->
     <line class="pe-dir" x1="152" y1="190" x2="162" y2="190" stroke="black" stroke-width="3"/>      <!-- 8 pé direito -->
-    <g class="parte" stroke="black" stroke-width="2">
+    <g class="olhos" stroke="black" stroke-width="2">
         <line x1="123" y1="59" x2="128" y2="64"/>
         <line x1="128" y1="59" x2="123" y2="64"/>
         <line x1="132" y1="59" x2="137" y2="64"/>
         <line x1="137" y1="59" x2="132" y2="64"/>
     </g>
-    <path class="parte" d="M122 74 Q130 66 138 74" stroke="black" stroke-width="2" fill="none"/>
+    <path class="boca" d="M122 74 Q130 66 138 74" stroke="black" stroke-width="2" fill="none"/>
 </svg>
 
 <div id="status"></div>

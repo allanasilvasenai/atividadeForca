@@ -20,8 +20,13 @@ let campoLetra = document.querySelector("#campo-letra");
 let btnEnter = document.querySelector("#btn-enter");
 let statusMensagem = document.querySelector("#status");
 
-// Partes do boneco: começam todas escondidas
-let partesBoneco = document.querySelectorAll("#boneco .parte");
+let btnReiniciar = document.querySelector("#btn-reiniciar");
+btnReiniciar.addEventListener("click", function () {
+    location.reload();
+});
+
+let ordemPartes = ["cabeca", "tronco", "braco-esq", "braco-dir", "perna-esq", "perna-dir", "pe-esq", "pe-dir", "olhos", "boca"];
+let partesBoneco = ordemPartes.map(nome => document.querySelector("#boneco ." + nome));
 partesBoneco.forEach(parte => parte.style.display = "none");
 
 btnEnter.addEventListener("click", testarLetra);
