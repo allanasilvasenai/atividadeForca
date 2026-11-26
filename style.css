@@ -1,0 +1,42 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #CAF0F8 ;
+    padding: 30px;
+    color: #023E8A;
+}
+
+.palavra {
+    background-color: #0077B6;
+    color: #CAF0F8;
+}
+
+.descartados {
+    background-color: #0077B6;
+    color: #CAF0F8;
+}
+
+.forca line {
+    stroke: #023E8A;
+    stroke-width: 6;
+    stroke-linecap: round;
+}
+
+#boneco .cabeca,
+#boneco .tronco,
+#boneco .braco-esq,
+#boneco .braco-dir,
+#boneco .perna-esq,
+#boneco .perna-dir,
+#boneco .pe-esq,
+#boneco .pe-dir,
+#boneco .boca {
+    stroke: #0077B6;
+}
+
+#boneco .olhos {
+    stroke: red;
+}

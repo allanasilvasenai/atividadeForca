@@ -4,25 +4,28 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jogo da Forca</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <h1>Jogo da Forca</h1>
     <p>Decifre as letras escondidas e descubra qual é a palavra !</p>
 
-    <p>Palavra: <strong id="palavra"></strong></p>
-    <p>Tentativas: <span id="tentativas">10</span></p>
-    <p>Letras Inválidas: <span id="descartados"></span></p>
+    <p>Palavra: <strong id="palavra" class="palavra"></strong></p>
+    <p>Tentativas: <span id="tentativas" class="tentativas">10</span></p>
+    <p>Letras Inválidas: <span id="descartados" class="descartados"></span></p>
 
   <input type="text" id="campo-letra" maxlength="1" placeholder="Digite uma letra:">
     <button id="btn-enter">Enter</button>
     <button id="btn-reiniciar">Reiniciar Jogo</button>
 
-
+    
     <svg id="boneco" width="200" height="250" viewBox="0 0 200 250">
-    <line x1="20" y1="240" x2="180" y2="240" stroke="black" stroke-width="4"/>
-    <line x1="60" y1="240" x2="60" y2="20" stroke="black" stroke-width="4"/>
-    <line x1="60" y1="20" x2="130" y2="20" stroke="black" stroke-width="4"/>
-    <line x1="130" y1="20" x2="130" y2="50" stroke="black" stroke-width="4"/>
+    <g class="forca">
+        <line x1="20" y1="240" x2="180" y2="240" stroke="black" stroke-width="4"/>
+        <line x1="60" y1="240" x2="60" y2="20" stroke="black" stroke-width="4"/>
+        <line x1="60" y1="20" x2="130" y2="20" stroke="black" stroke-width="4"/>
+        <line x1="130" y1="20" x2="130" y2="50" stroke="black" stroke-width="4"/>
+    </g>
 
     <!-- boneco -->
     <circle class="cabeca" cx="130" cy="65" r="15" stroke="black" stroke-width="3" fill="none"/>    <!-- 1 cabeça -->
